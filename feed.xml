@@ -3,12 +3,35 @@
     <title>jestbubbles</title>
     <link href="https://jestbubbles.github.io/feed.xml" rel="self" />
     <link href="https://jestbubbles.github.io" />
-    <updated>2026-12-04T11:01:00-08:00</updated>
+    <updated>2026-12-04T16:09:06-08:00</updated>
     <author>
         <name>Jess Floam</name>
     </author>
     <id>https://jestbubbles.github.io</id>
 
+    <entry>
+        <title>RIOT, GRRL!! 2027</title>
+        <author>
+            <name>Jess Floam</name>
+        </author>
+        <link href="https://jestbubbles.github.io/riot/"/>
+        <id>https://jestbubbles.github.io/riot/</id>
+        <media:content url="https://jestbubbles.github.io/media/posts/31/punk-jess.png" medium="image" />
+
+        <updated>2026-12-04T16:09:06-08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://jestbubbles.github.io/media/posts/31/punk-jess.png" alt="" />
+                    Thanks for supporting local music :) -jess riot
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://jestbubbles.github.io/media/posts/31/punk-jess.png" class="type:primaryImage" alt="" /></p>
+                <figure class="post__image"><span style="color: #000000;">Thanks for supporting local music <br>:) <br>-jess<br><br><img loading="lazy"  src="https://jestbubbles.github.io/media/posts/31/Jess-Floam-moonlit-pipes-riot-grrl-track-list.png" alt="" width="596" height="745" sizes="(max-width: 48em) 100vw, 768px" srcset="https://jestbubbles.github.io/media/posts/31/responsive/Jess-Floam-moonlit-pipes-riot-grrl-track-list-xs.png 300w ,https://jestbubbles.github.io/media/posts/31/responsive/Jess-Floam-moonlit-pipes-riot-grrl-track-list-sm.png 480w ,https://jestbubbles.github.io/media/posts/31/responsive/Jess-Floam-moonlit-pipes-riot-grrl-track-list-md.png 768w ,https://jestbubbles.github.io/media/posts/31/responsive/Jess-Floam-moonlit-pipes-riot-grrl-track-list-lg.png 1024w ,https://jestbubbles.github.io/media/posts/31/responsive/Jess-Floam-moonlit-pipes-riot-grrl-track-list-xl.png 1360w ,https://jestbubbles.github.io/media/posts/31/responsive/Jess-Floam-moonlit-pipes-riot-grrl-track-list-2xl.png 1600w"></figure>riot<br><br><br><br><br></span></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>ILTWYM</title>
         <author>
@@ -4895,22 +4918,6 @@
 </div>
 <p><span style="color: #000000;">PAST SHOWS:</span></p>
 <p><span style="color: #000000;"><a href=" https://therendezvous.boldtypetickets.com/events/159155353/the-cat-the-canary-halloween-show-by-jess-floam" target="_blank" rel="noopener noreferrer" style="color: #000000;">The Cat &amp; The Canary Halloween Show - OCT 25 6PM at THE RENDEZVOUS</a></span></p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>𓃠</title>
-        <author>
-            <name>Jess Floam</name>
-        </author>
-        <link href="https://jestbubbles.github.io/hanginthere/"/>
-        <id>https://jestbubbles.github.io/hanginthere/</id>
-
-        <updated>2022-12-16T14:33:38-08:00</updated>
-            <summary></summary>
-        <content type="html">
-            <![CDATA[
-                <figure class="post__image"><img loading="lazy"  src="https://jestbubbles.github.io/media/posts/20/hanginthere.png" alt="" width="655" height="1017" sizes="(max-width: 48em) 100vw, 768px" srcset="https://jestbubbles.github.io/media/posts/20/responsive/hanginthere-xs.png 300w ,https://jestbubbles.github.io/media/posts/20/responsive/hanginthere-sm.png 480w ,https://jestbubbles.github.io/media/posts/20/responsive/hanginthere-md.png 768w ,https://jestbubbles.github.io/media/posts/20/responsive/hanginthere-lg.png 1024w ,https://jestbubbles.github.io/media/posts/20/responsive/hanginthere-xl.png 1360w ,https://jestbubbles.github.io/media/posts/20/responsive/hanginthere-2xl.png 1600w"></figure>
             ]]>
         </content>
     </entry>
